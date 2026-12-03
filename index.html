@@ -1,473 +1,376 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>LOOPFRAME | Bold clips from long video</title>
-<meta name="description" content="LOOPFRAME turns your long videos into captioned 5-second clips, ready to post.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Loopframe Media | Central Coast Videography and Meta Ads</title>
+<meta name="description" content="Loopframe Media is a Central Coast, NSW videography and digital marketing agency. Professional business video, social media content and Meta Ads.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Anton&display=swap" rel="stylesheet">
-<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20240%20240%22%3E%3Crect%20width%3D%22240%22%20height%3D%22240%22%20rx%3D%2254%22%20fill%3D%22%231B1A18%22/%3E%3Cg%20transform%3D%22translate%2820%2020%29%22%3E%3Crect%20x%3D%2234%22%20y%3D%22128%22%20width%3D%2236%22%20height%3D%2248%22%20rx%3D%229%22%20fill%3D%22%23EDEFEE%22/%3E%3Crect%20x%3D%2282%22%20y%3D%2296%22%20width%3D%2236%22%20height%3D%2280%22%20rx%3D%229%22%20fill%3D%22%23D08856%22/%3E%3Crect%20x%3D%22130%22%20y%3D%2264%22%20width%3D%2236%22%20height%3D%22112%22%20rx%3D%229%22%20fill%3D%22%23AA210F%22/%3E%3Cpath%20d%3D%22M30%2074%20L88%2046%20L116%2060%20L170%2022%22%20fill%3D%22none%22%20stroke%3D%22%23D08856%22%20stroke-width%3D%2212%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22/%3E%3Cpath%20d%3D%22M142%2020%20L172%2020%20L172%2050%22%20fill%3D%22none%22%20stroke%3D%22%23D08856%22%20stroke-width%3D%2212%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22/%3E%3C/g%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%235C3522'/%3E%3Cpath d='M20 18h10a9 9 0 0 1 0 18H20z' fill='%23FBF0CC'/%3E%3Cpath d='M26 30h12a9 9 0 0 1 0 18H26z' fill='%231F9C97'/%3E%3C/svg%3E">
 <style>
-:root{--or:#AA210F;--or2:#41403C;--ye:#EDEFEE;--bk:#1B1A18;--pk:#D08856;--cr:#EDEFEE;--bl:#41403C;--h:Anton,Impact,"Arial Narrow Bold",sans-serif;--b:"Helvetica Neue",Arial,sans-serif}
-*{box-sizing:border-box}
-html{scroll-behavior:smooth}
-body{margin:0;background:var(--ye);color:var(--bk);font-family:var(--b);line-height:1.5}
-a{color:inherit}
-:focus-visible{outline:3px solid var(--bk);outline-offset:3px}
-.btn{display:inline-block;background:var(--ye);color:var(--bk);font:400 18px/1 var(--h);letter-spacing:.06em;text-transform:uppercase;padding:16px 30px;border-radius:99px;text-decoration:none;border:0;cursor:pointer;pointer-events:auto}
-.btn.k{background:var(--bk);color:var(--ye)}
-nav{position:fixed;top:0;left:0;right:0;z-index:50;display:flex;justify-content:space-between;align-items:center;padding:16px 4vw;color:#fff;background:rgba(27,26,24,.88);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);font-family:var(--h);letter-spacing:.08em}
-nav a{text-decoration:none}
-nav .logo{font-size:26px}
-nav .links{display:flex;gap:28px;font-size:16px}
-@media(max-width:760px){nav .links{display:none}}
+:root{--cream:#FBF0CC;--cream2:#F4E4B3;--paper:#FFF9E6;--brown:#5C3522;--deep:#2B180E;--mid:#8A5A3F;--teal:#1F9C97;--teal2:#157A76;
+--serif:Fraunces,Georgia,serif;--sans:Inter,"Helvetica Neue",Arial,sans-serif;--line:rgba(92,53,34,.18)}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{background:var(--cream);color:var(--brown);font-family:var(--sans);font-size:17px;line-height:1.6;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+img,video{display:block;max-width:100%}
+.wrap{max-width:1180px;margin:0 auto;padding:0 28px}
+h1,h2,h3{font-family:var(--serif);font-weight:600;line-height:1.05;letter-spacing:-.02em;color:var(--deep)}
+h2{font-size:clamp(34px,4.6vw,56px)}
+.eyebrow{display:inline-flex;align-items:center;gap:10px;font-size:13px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--teal2);margin-bottom:18px}
+.eyebrow:before{content:"";width:26px;height:2px;background:var(--teal)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:14px 26px;border-radius:999px;font-weight:600;font-size:15px;border:1.5px solid var(--brown);background:var(--brown);color:var(--cream);transition:.2s;cursor:pointer;font-family:var(--sans)}
+.btn:hover{background:var(--deep);transform:translateY(-2px)}
+.btn.teal{background:var(--teal);border-color:var(--teal);color:#fff}
+.btn.teal:hover{background:var(--teal2);border-color:var(--teal2)}
+.btn.ghost{background:transparent;color:var(--brown)}
+.btn.ghost:hover{background:var(--brown);color:var(--cream)}
+section{padding:112px 0}
 
-/* ---------- story: the laptop spins as you scroll ---------- */
-.story{height:520vh;position:relative}
-.stage{position:sticky;top:0;height:100vh;height:100dvh;overflow:hidden;background:radial-gradient(ellipse at 50% 48%,#4a2a20 0%,#26201c 45%,#0d0c0b 100%);perspective:1900px}
-#water{position:absolute;inset:0;width:100%;height:100%;display:block;z-index:0;pointer-events:none}
-.stage::after{content:"";position:absolute;inset:0;background:radial-gradient(ellipse at 50% 50%,transparent 45%,rgba(0,0,0,.45) 100%);pointer-events:none;z-index:4}
-.tx{position:absolute;left:0;right:0;top:13vh;text-align:center;z-index:1;padding:0 4vw;pointer-events:none;will-change:opacity,transform}
-.tx h1,.tx h2{margin:0;font:400 clamp(56px,13.5vw,230px)/.86 var(--h);color:var(--ye);text-transform:uppercase;letter-spacing:-.005em}
-.tx h2{font-size:clamp(46px,10.5vw,175px)}
-.tx p{margin:2vh auto 0;max-width:34ch;color:var(--cr);font:600 clamp(15px,1.6vw,22px)/1.3 var(--b)}
-.tx .btn{margin-top:3vh}
-.tx.l0{pointer-events:none}
-.glow{position:absolute;left:50%;top:58%;width:900px;height:900px;margin:-450px 0 0 -450px;border-radius:50%;background:radial-gradient(circle,rgba(208,136,86,.14),transparent 62%);z-index:1;pointer-events:none}
-.floor{position:absolute;left:50%;top:88%;width:900px;height:240px;margin:-120px 0 0 -450px;border-radius:50%;background:radial-gradient(ellipse,rgba(0,0,0,.65),transparent 68%);z-index:1}
-.rig{position:absolute;left:50%;top:60%;width:0;height:0;transform-style:preserve-3d;z-index:3;pointer-events:none}
-.rig *{transform-style:preserve-3d}
-.bg,.dg{position:absolute;left:-360px;top:-11px;width:720px;height:22px}
-.bg>div,.dg>div{position:absolute;backface-visibility:hidden}
-.th{position:absolute;left:0;top:0;width:0;height:0}
-.front{left:0;top:0;width:720px;height:22px;background:linear-gradient(#55565b,#232427 60%,#18191b);border-radius:0 0 20px 20px;transform:translateZ(256px)}
-.front::after{content:"";position:absolute;left:50%;top:0;width:130px;height:8px;margin-left:-65px;background:#66676d;border-radius:0 0 10px 10px}
-.back{left:0;top:0;width:720px;height:22px;background:#17181a;transform:rotateY(180deg) translateZ(256px)}
-.sl,.sr{left:104px;top:0;width:512px;height:22px;background:linear-gradient(#4a4b50,#1c1d1f)}
-.sl{transform:rotateY(-90deg) translateZ(360px)}.sr{transform:rotateY(90deg) translateZ(360px)}
-.bot{left:0;top:-245px;width:720px;height:512px;background:#0b0b0c;transform:rotateX(-90deg) translateZ(11px)}
-.deck{left:0;top:-245px;width:720px;height:512px;border-radius:26px;background:linear-gradient(160deg,#3d3e42,#2b2c2f 45%,#232427);box-shadow:inset 0 0 0 1px #505156,inset 0 0 50px rgba(0,0,0,.4);transform:rotateX(90deg) translateZ(11px)}
-.deck::after{content:"";position:absolute;inset:0;border-radius:26px;background:linear-gradient(115deg,transparent 38%,rgba(255,200,120,.12) 50%,transparent 62%)}
-.grl,.grr{position:absolute;top:36px;width:46px;height:214px;background-image:radial-gradient(#050506 1.4px,transparent 1.9px);background-size:6px 6px}
-.grl{left:16px}.grr{right:16px}
-.keys{position:absolute;left:78px;top:34px;width:564px;height:228px;padding:3px;background:#050506;border-radius:7px;display:flex;flex-direction:column;box-shadow:0 0 0 1px #3a3b3f}
-.kr{display:flex;flex:1}
-.kk{flex:var(--w);margin:1.5px;border-radius:4px;background:linear-gradient(#1a1b1d,#09090a);box-shadow:inset 0 1px 0 rgba(255,255,255,.09),0 1px 1px #000;color:#6d6e73;font:5.5px/1 system-ui,sans-serif;display:flex;align-items:center;justify-content:center;overflow:hidden}
-.pad{position:absolute;left:228px;top:300px;width:264px;height:176px;border-radius:12px;background:linear-gradient(#303135,#25262a);box-shadow:inset 0 0 0 1px #4a4b50,inset 0 1px 0 rgba(255,255,255,.08)}
-.df{height:12px;top:5px;background:linear-gradient(#4a4b50,#2a2b2e)}
-.dfr{left:0;width:720px;transform:translateZ(256px)}
-.dfl{left:104px;width:512px;transform:rotateY(-90deg) translateZ(360px)}
-.dfs{left:104px;width:512px;transform:rotateY(90deg) translateZ(360px)}
-.lidg{position:absolute;left:-360px;top:0;width:720px;height:0;transform:translate3d(0,-12px,-256px)}
-.lid{position:absolute;left:0;top:-500px;width:720px;height:500px;transform-origin:50% 100%}
-.lid>div{position:absolute;inset:0;backface-visibility:hidden;border-radius:22px 22px 8px 8px;overflow:hidden}
-.lf{background:#020203;padding:9px 9px 14px;border:2px solid #404146;transform:translateZ(1px)}
-.lb{background:url(lid.jpg) -158.8px -88.2px/1037.6px 677.4px no-repeat,linear-gradient(180deg,#5f5e62,#2f2f32 55%,#1c1c1e);box-shadow:inset 0 0 0 1px #6a696d;transform:rotateY(180deg) translateZ(1px)}
+/* nav */
+header.nav{position:sticky;top:0;z-index:50;background:rgba(251,240,204,.9);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+header.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:72px}
+.logo{display:flex;align-items:center;gap:11px;font-family:var(--serif);font-weight:700;font-size:23px;letter-spacing:-.02em;color:var(--deep)}
+.logo svg{width:30px;height:30px}
+.logo small{font-family:var(--sans);font-weight:600;font-size:11px;letter-spacing:.2em;color:var(--mid);margin-left:2px;align-self:flex-end;padding-bottom:3px}
+header.nav ul{display:flex;gap:34px;list-style:none;font-size:15px;font-weight:500}
+header.nav ul a{opacity:.8;transition:.2s}header.nav ul a:hover{opacity:1;color:var(--teal2)}
+header.nav .btn{padding:10px 20px}
+@media(max-width:900px){header.nav ul{display:none}}
 
-/* editor on the screen */
-.cc{position:relative;width:100%;height:100%;display:grid;grid-template-columns:1fr 150px;grid-template-rows:28px 1fr 130px;background:#1b1c21;color:#e7e7ea;font-size:9px;border-radius:10px;overflow:hidden;font-family:"Segoe UI",var(--b)}
-.bar{grid-column:1/3;display:flex;align-items:center;justify-content:space-between;padding:0 10px;background:#111216;border-bottom:1px solid #2a2b32}
-.bar b{display:flex;gap:6px;align-items:center;font-size:11px}
-.bar b i{width:14px;height:14px;border-radius:4px;background:linear-gradient(135deg,#D08856,#AA210F)}
-.bar u{text-decoration:none;background:var(--or);color:var(--ye);padding:4px 12px;border-radius:5px;font-weight:700}
-.stg{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;padding:8px}
-.pv{position:relative;height:236px;aspect-ratio:9/16;border-radius:5px;overflow:hidden;background:#000}
-.pv video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity .25s}
-.pv video.on{opacity:1}
-.pv em{position:absolute;left:5px;top:5px;z-index:2;font:700 7px/1 var(--b);font-style:normal;background:rgba(0,0,0,.6);color:#fff;padding:3px 6px;border-radius:99px}
-.pan{background:#14151a;border-left:1px solid #2a2b32;padding:8px;overflow:hidden}
-.pan h4{margin:0 0 6px;font-size:9px;opacity:.7}
-.pan div.c{display:flex;justify-content:space-between;background:#23242b;border-radius:5px;padding:4px 7px;margin-bottom:3px;opacity:0;transition:opacity .3s,background .2s}
-.pan div.c.on{opacity:1}
-.pan div.c.act{background:var(--or);color:var(--ye)}
-.tlw{grid-column:1/3;background:#14151a;border-top:1px solid #2a2b32;padding:6px 10px}
-.rul{display:flex;justify-content:space-between;opacity:.55;margin:2px 0 4px}
-.trk{position:relative}
-.vt{display:flex;height:50px}
-.seg{flex:1;border-radius:4px;transition:margin .3s,box-shadow .2s;display:flex;align-items:flex-end;justify-content:center;font-weight:800;font-size:9px;color:transparent;background:linear-gradient(135deg,hsl(var(--h) 70% 50%),hsl(calc(var(--h) + 30) 50% 22%));background-size:cover;background-position:center;text-shadow:0 1px 2px #000}
-.seg.cut{margin-right:5px;color:#fff}
-.seg.act{box-shadow:0 0 0 2px #fff}
-.ph{position:absolute;top:-4px;bottom:-4px;width:2px;background:#fff;z-index:3}
-.ph::before{content:"";position:absolute;top:0;left:-4px;width:10px;height:8px;background:var(--or);border-radius:2px}
-.st{margin-top:6px;opacity:.7}
+/* hero */
+.hero{padding:76px 0 100px;position:relative;overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:1.05fr .95fr;gap:60px;align-items:center}
+.hero h1{font-size:clamp(46px,6.6vw,88px);margin-bottom:26px}
+.hero h1 em{font-style:italic;font-weight:500;color:var(--teal2)}
+.hero p.lead{font-size:20px;max-width:520px;color:var(--mid);margin-bottom:34px}
+.hero .row{display:flex;gap:14px;flex-wrap:wrap}
+.hero .meta{display:flex;gap:34px;flex-wrap:wrap;margin-top:54px;padding-top:26px;border-top:1px solid var(--line);font-size:14px}
+.hero .meta b{display:block;font-family:var(--serif);font-size:20px;color:var(--deep);font-weight:600}
+.hero .meta span{color:var(--mid)}
+.vids{position:relative;min-height:440px}
+.hp{display:grid;gap:16px;align-content:center;height:100%}
+.hp1{background:var(--paper);border:1px solid var(--line);border-radius:22px;padding:26px 30px 26px 84px;position:relative;box-shadow:0 24px 40px -28px rgba(43,24,14,.4)}
+.hp1 span{position:absolute;left:28px;top:22px;font-family:var(--serif);font-size:34px;font-weight:600;color:var(--teal)}
+.hp1 b{font-family:var(--serif);font-size:26px;color:var(--deep);display:block}
+.hp1 p{font-size:15px;color:var(--mid);margin-top:4px}
+.hp1.t{background:var(--teal);border-color:var(--teal)}.hp1.t span,.hp1.t b,.hp1.t p{color:#fff}
+.kit{background:var(--brown);color:var(--cream);border-radius:28px;padding:42px}
+.kit h3{color:var(--cream);font-size:28px;margin-bottom:18px}
+.kit ul{list-style:none}.kit li{padding:16px 0;border-top:1px solid rgba(251,240,204,.18);display:flex;justify-content:space-between;gap:16px}
+.kit li b{color:var(--teal);font-weight:600}
+.vc{position:absolute;border-radius:22px;overflow:hidden;background:var(--deep);box-shadow:0 30px 60px -20px rgba(43,24,14,.45);cursor:pointer}
+.vc video{width:100%;height:100%;object-fit:cover}
+.vc .tg{position:absolute;left:14px;bottom:14px;background:var(--cream);color:var(--deep);font-size:12px;font-weight:600;padding:5px 12px;border-radius:999px}
+.vc .sd{position:absolute;right:12px;top:12px;width:34px;height:34px;border-radius:50%;background:rgba(43,24,14,.6);display:grid;place-items:center}
+.vc .sd svg{width:16px;height:16px;fill:none;stroke:#fff;stroke-width:2;stroke-linecap:round}
+.vc .sd .on{display:none}.vc.snd .sd .on{display:block}.vc.snd .sd .off{display:none}
+.vc.a{width:262px;height:466px;left:0;top:50px}
+.vc.b{width:230px;height:408px;right:0;top:0;border:6px solid var(--cream)}
+.badge{position:absolute;right:30px;bottom:6px;background:var(--teal);color:#fff;border-radius:18px;padding:16px 22px;font-family:var(--serif);font-size:19px;line-height:1.2;box-shadow:0 18px 40px -14px rgba(21,122,118,.7)}
+.badge small{display:block;font-family:var(--sans);font-size:12px;opacity:.85;font-weight:500;margin-top:3px}
+@media(max-width:940px){.hero .wrap{grid-template-columns:1fr}.vids{height:520px;max-width:520px;margin:0 auto;width:100%}}
+@media(max-width:480px){.vc.a{width:46%;height:auto;aspect-ratio:9/16}.vc.b{width:42%;height:auto;aspect-ratio:9/16}.vids{height:430px}}
 
-/* ---------- content sections ---------- */
-.wrap{max-width:1300px;margin:0 auto;padding:0 5vw}
-.craft{padding:16vh 0}
-.craft .wrap{display:grid;grid-template-columns:1fr;gap:7vh}
-.big{font:400 clamp(48px,8.4vw,130px)/.88 var(--h);text-transform:uppercase;margin:0 0 3vh;letter-spacing:-.005em}
-.craft p{font-size:clamp(17px,1.6vw,22px);max-width:36ch;margin:0 0 3vh;font-weight:500}
-.coll{display:grid;grid-template-columns:repeat(4,1fr);gap:clamp(12px,2vw,28px);padding-bottom:30px}
-.cd{position:relative;aspect-ratio:9/16;border-radius:16px;overflow:hidden;background:#000;box-shadow:0 18px 36px rgba(0,0,0,.3);cursor:pointer;transition:transform .5s cubic-bezier(.22,.8,.24,1)}
-.cd video{display:block;width:100%;height:100%;object-fit:cover}
-.cd b{position:absolute;left:12px;top:12px;font:400 20px/1 var(--h);letter-spacing:.04em;background:#000;color:var(--ye);padding:6px 12px;border-radius:99px;z-index:2}
-.cd .snd{position:absolute;right:10px;bottom:14px;width:42px;height:42px;border-radius:50%;border:0;background:rgba(0,0,0,.7);color:var(--ye);cursor:pointer;display:grid;place-items:center;z-index:2}
-.cd .snd svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
-.cd .snd .on{display:none}.cd.sound .snd .on{display:block}.cd.sound .snd .off{display:none}
-.cd .pb{position:absolute;left:0;bottom:0;height:4px;width:0;background:var(--ye);z-index:2}
-.cd:nth-child(1){transform:rotate(-2.5deg)}
-.cd:nth-child(2){transform:translateY(26px) rotate(2deg)}
-.cd:nth-child(3){transform:rotate(-2deg)}
-.cd:nth-child(4){transform:translateY(26px) rotate(2.5deg)}
-.cd:hover{transform:translateY(-8px) rotate(0)}
-@media(max-width:860px){.coll{grid-template-columns:repeat(2,1fr)}}
+/* marquee */
+.strip{background:var(--brown);color:var(--cream);padding:20px 0;overflow:hidden;white-space:nowrap}
+.strip div{display:inline-flex;gap:46px;animation:mq 38s linear infinite;font-family:var(--serif);font-size:20px;font-style:italic}
+.strip span:after{content:"\2022";margin-left:46px;color:var(--teal)}
+@keyframes mq{to{transform:translateX(-50%)}}
+@media(prefers-reduced-motion:reduce){.strip div{animation:none}}
 
-.how{background:var(--bk);color:var(--cr);padding:16vh 0}
-.how .big{color:var(--ye)}
-.st3{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:20px}
-.stp{background:var(--or);color:var(--bk);border-radius:24px;padding:30px;min-height:260px;display:flex;flex-direction:column;justify-content:space-between}
-.stp:nth-child(1){color:var(--ye)}.stp:nth-child(2){background:var(--bl);color:var(--ye)}.stp:nth-child(3){background:var(--pk)}
-.stp b{font:400 clamp(30px,3.2vw,46px)/.95 var(--h);text-transform:uppercase}
-.stp span{font-weight:600;max-width:26ch}
+/* services */
+.sh{max-width:680px;margin-bottom:56px}
+.sh p{margin-top:16px;color:var(--mid);font-size:18px}
+.svc{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+@media(max-width:1000px){.svc{grid-template-columns:repeat(2,1fr)}}@media(max-width:560px){.svc{grid-template-columns:1fr}}
+.sv{background:var(--paper);border:1px solid var(--line);border-radius:22px;padding:30px 26px;transition:.25s}
+.sv:hover{transform:translateY(-6px);border-color:var(--teal);box-shadow:0 24px 40px -24px rgba(43,24,14,.35)}
+.sv i{font-style:normal;font-family:var(--serif);font-size:15px;color:var(--teal2);font-weight:600}
+.sv h3{font-size:23px;margin:14px 0 10px}
+.sv p{font-size:15px;color:var(--mid)}
 
-
-/* ---------- on-location shoots ---------- */
-.loc{padding:16vh 0;background:var(--ye)}
-.loc .wrap{display:grid;grid-template-columns:1.05fr 1fr;gap:6vw;align-items:center}
-.loc .kick{display:inline-block;background:var(--bk);color:var(--ye);font:400 16px/1 var(--h);letter-spacing:.08em;text-transform:uppercase;padding:9px 16px;border-radius:99px;margin-bottom:3vh}
-.loc .big{margin-bottom:3vh}
-.loc p.lead{font-size:clamp(17px,1.6vw,22px);max-width:40ch;margin:0 0 3vh;font-weight:500}
-.eq{display:flex;flex-wrap:wrap;gap:10px;margin:0 0 4vh;padding:0;list-style:none}
-.eq li{border:3px solid var(--bk);border-radius:99px;padding:9px 18px;font-weight:700;font-size:15px}
-.eq li:nth-child(odd){background:var(--pk);border-color:var(--pk)}
-.ls{display:grid;gap:12px;margin:0 0 4vh;padding:0;list-style:none;max-width:46ch}
-.ls li{display:flex;gap:14px;align-items:baseline;font-weight:600}
-.ls i{font:400 28px/1 var(--h);font-style:normal;color:var(--or)}
-.locv{display:grid;grid-template-columns:1fr 1fr;gap:clamp(12px,2vw,26px);padding-bottom:30px}
-.locv .cd{background:var(--bk)}
-.cd .nov{position:absolute;inset:0;z-index:1;display:grid;place-content:center;gap:10px;text-align:center;padding:18px;background:linear-gradient(160deg,#41403C,#1B1A18);color:var(--cr);font:400 clamp(20px,2.2vw,28px)/1.05 var(--h);text-transform:uppercase}
-.cd .nov small{font:600 12px/1.3 var(--b);text-transform:none;opacity:.7}
+/* work */
+.work{background:var(--deep);color:var(--cream)}
+.work h2,.work h3{color:var(--cream)}.work .sh p{color:#d9c49a}.work .eyebrow{color:var(--teal)}
+.reel{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+@media(max-width:900px){.reel{grid-template-columns:repeat(2,1fr)}}
+.cd{position:relative;aspect-ratio:9/16;border-radius:20px;overflow:hidden;background:#1d0f08;cursor:pointer;border:1px solid rgba(251,240,204,.12)}
+.cd video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.cd:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 55%,rgba(20,10,5,.88));pointer-events:none}
+.cd .m{position:absolute;left:16px;right:16px;bottom:14px;z-index:2}
+.cd .m b{display:inline-block;background:var(--teal);color:#fff;font-size:11px;font-weight:600;padding:3px 10px;border-radius:999px;letter-spacing:.04em}
+.cd .m h3{font-size:19px;margin-top:8px}
+.cd .sd{position:absolute;right:12px;top:12px;z-index:2;width:34px;height:34px;border-radius:50%;background:rgba(20,10,5,.6);display:grid;place-items:center}
+.cd .sd svg{width:16px;height:16px;fill:none;stroke:#fff;stroke-width:2;stroke-linecap:round}
+.cd .sd .on{display:none}.cd.snd .sd .on{display:block}.cd.snd .sd .off{display:none}
+.cd .nov{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;text-align:center;padding:24px;font-size:14px;color:#d9c49a;background:#241209;font-family:var(--serif);font-style:italic}
 .cd.ok .nov{display:none}
-.locv .cd:not(.ok) b,.locv .cd:not(.ok) .snd,.locv .cd:not(.ok) .pb{display:none}
-.cd .lt{position:absolute;left:12px;bottom:14px;z-index:2;font:700 12px/1 var(--b);font-style:normal;letter-spacing:.06em;text-transform:uppercase;background:var(--pk);color:var(--bk);padding:7px 11px;border-radius:99px}
-@media(max-width:860px){.loc .wrap{grid-template-columns:1fr}}
-.pk{background:var(--or);padding:16vh 0}
-.pk .big{color:var(--ye)}
-.plans{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:20px}
-.plan{background:var(--bk);color:var(--cr);border-radius:24px;padding:34px;display:flex;flex-direction:column}
-.plan.hot{background:var(--pk);color:var(--bk)}
-.plan h3{margin:0;font:400 30px/1 var(--h);text-transform:uppercase}
-.plan .pr{font:400 64px/1 var(--h);margin:14px 0}
-.plan .pr small{font:600 16px var(--b);opacity:.65}
-.plan ul{margin:0 0 28px;padding-left:20px;flex:1;font-weight:500}
-.plan .btn{text-align:center}
-.plan.hot .btn{background:var(--bk);color:var(--ye)}
+.note{margin-top:26px;font-size:14px;color:#d9c49a}
 
+/* how */
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:0;border-top:1px solid var(--line)}
+@media(max-width:860px){.steps{grid-template-columns:1fr}}
+.stp{padding:36px 34px 10px 0}
+.stp b{font-family:var(--serif);font-size:62px;line-height:1;color:var(--teal);font-weight:600;display:block;margin-bottom:12px}
+.stp h3{font-size:25px;margin-bottom:10px}
+.stp p{color:var(--mid);font-size:16px;max-width:320px}
 
-.rev{padding:16vh 0;background:var(--ye)}
-.rev .sub{max-width:44ch;font-weight:500;font-size:clamp(17px,1.6vw,22px);margin:0 0 6vh}
-.rg{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:20px}
-.rc{background:var(--bk);color:var(--cr);border-radius:24px;padding:30px;display:flex;flex-direction:column;gap:18px;min-height:280px}
-.rc:nth-child(2){background:var(--or);color:var(--ye)}.rc:nth-child(2) .stars{color:var(--ye)}
-.rc .stars{color:var(--pk);letter-spacing:.2em;font-size:18px}
-.rc q{quotes:none;font-weight:600;font-size:18px;line-height:1.4;flex:1}
-.rc .who{display:flex;align-items:center;gap:12px}
-.rc .av{width:44px;height:44px;border-radius:50%;background:var(--pk);color:var(--bk);display:grid;place-items:center;font:400 20px/1 var(--h)}
-.rc .who b{display:block;font:400 18px/1.1 var(--h);letter-spacing:.04em;text-transform:uppercase}
-.rc .who span{font-size:13px;opacity:.7}
-.rc.ph2{border:3px dashed var(--or);background:transparent;color:var(--bk)}
-.rc.ph2 .stars{color:var(--or)}
-.nl{padding:14vh 0}
-.nl .wrap{display:grid;grid-template-columns:1.2fr 1fr;gap:5vw;align-items:center}
-.nlc{background:var(--pk);border-radius:28px;padding:clamp(26px,4vw,50px);color:var(--bk)}
-.nlc p{margin:0 0 18px;font-weight:700;font-size:18px}
-.nlc input{width:100%;padding:16px 20px;border-radius:99px;border:3px solid var(--bk);font:600 17px var(--b);margin-bottom:12px;background:#fff}
-@media(max-width:860px){.nl .wrap{grid-template-columns:1fr}}
+/* videography */
+.vg{background:var(--cream2)}
+.vg .wrap{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:center}
+@media(max-width:900px){.vg .wrap{grid-template-columns:1fr}}
+.vg h2{margin-bottom:20px}
+.vg .lead{color:var(--mid);font-size:18px;margin-bottom:26px}
+.chk{list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:12px 22px;margin-bottom:28px}
+@media(max-width:560px){.chk{grid-template-columns:1fr}}
+.chk li{position:relative;padding-left:28px;font-size:16px;font-weight:500}
+.chk li:before{content:"";position:absolute;left:0;top:7px;width:14px;height:8px;border-left:2.5px solid var(--teal);border-bottom:2.5px solid var(--teal);transform:rotate(-45deg)}
+.gear{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:32px}
+.gear span{border:1.5px solid var(--brown);border-radius:999px;padding:7px 16px;font-size:14px;font-weight:500}
+.locv{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.locv .cd{border-color:var(--line)}
+.locv .cd:nth-child(2){margin-top:44px}
 
-.faq{padding:6vh 0 14vh}
-details{border-top:3px solid var(--bk);padding:20px 0;max-width:820px}
-details:last-of-type{border-bottom:3px solid var(--bk)}
-summary{cursor:pointer;font:400 clamp(24px,3vw,36px)/1.05 var(--h);text-transform:uppercase;list-style:none;display:flex;justify-content:space-between;gap:20px}
-summary::after{content:"+"}
-details[open] summary::after{content:"\2212"}
-details p{margin:12px 0 0;font-weight:500;max-width:56ch}
+/* ads */
+.ads .wrap{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:center}
+@media(max-width:900px){.ads .wrap{grid-template-columns:1fr}}
+.ads h2{margin-bottom:18px}.ads .lead{color:var(--mid);font-size:18px;margin-bottom:28px}
+.incl{background:var(--brown);color:var(--cream);border-radius:28px;padding:42px}
+.incl h3{color:var(--cream);font-size:28px;margin-bottom:22px}
+.incl ul{list-style:none}
+.incl li{padding:13px 0;border-top:1px solid rgba(251,240,204,.18);display:flex;gap:14px;align-items:center;font-weight:500}
+.incl li:before{content:"";width:9px;height:9px;border-radius:50%;background:var(--teal);flex:none}
+.incl p{margin-top:22px;font-size:14px;color:#e3cd9b}
 
+/* who */
+.who{background:var(--deep);color:var(--cream);padding:90px 0}
+.who h2{color:var(--cream);margin-bottom:18px}
+.who .wrap{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
+@media(max-width:900px){.who .wrap{grid-template-columns:1fr}}
+.who p{color:#d9c49a}
+.tags{display:flex;flex-wrap:wrap;gap:10px}
+.tags span{border:1.5px solid rgba(251,240,204,.35);border-radius:999px;padding:9px 18px;font-size:15px}
 
-/* ---------- about ---------- */
-.abt{background:var(--bk);color:var(--cr);padding:16vh 0 14vh}
-.abt .wrap{display:grid;grid-template-columns:.9fr 1.1fr;gap:6vw;align-items:start}
-.abt .big{color:var(--ye);margin:0}
-.abt .big span{color:var(--pk)}
-.abt p{font-size:clamp(17px,1.6vw,22px);line-height:1.55;font-weight:500;margin:0 0 3vh;max-width:46ch}
-.abt p b{color:var(--ye)}
-.abt .tag{grid-column:1/-1;font:400 clamp(40px,8vw,128px)/.9 var(--h);text-transform:uppercase;letter-spacing:-.005em;color:var(--pk);margin-top:4vh;border-top:3px solid rgba(237,239,238,.18);padding-top:5vh}
-.abt .tag em{font-style:normal;color:var(--ye)}
-@media(max-width:860px){.abt .wrap{grid-template-columns:1fr;gap:4vh}}
-footer{background:var(--bl);color:var(--ye);padding:8vh 5vw 4vh;overflow:hidden}
-footer .mega{font:400 clamp(48px,14.5vw,250px)/.82 var(--h);text-transform:uppercase;letter-spacing:-.01em;color:var(--pk);margin:0 0 4vh}
-footer .row{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;font-weight:700}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+/* pricing */
+.plans{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;align-items:stretch}
+@media(max-width:940px){.plans{grid-template-columns:1fr}}
+.plan{background:var(--paper);border:1px solid var(--line);border-radius:26px;padding:38px 32px;display:flex;flex-direction:column;position:relative}
+.plan.hot{background:var(--brown);color:var(--cream);border-color:var(--brown);transform:translateY(-14px)}
+@media(max-width:940px){.plan.hot{transform:none}}
+.plan.hot h3{color:var(--cream)}
+.plan .pop{position:absolute;top:-13px;left:32px;background:var(--teal);color:#fff;font-size:12px;font-weight:600;letter-spacing:.06em;padding:5px 14px;border-radius:999px}
+.plan h3{font-size:28px}
+.pr{font-family:var(--serif);font-size:54px;font-weight:600;line-height:1;margin:18px 0 22px;letter-spacing:-.03em}
+.pr small{font-family:var(--sans);font-size:14px;font-weight:500;opacity:.7;letter-spacing:0}
+.plan ul{list-style:none;margin-bottom:30px;flex:1}
+.plan li{position:relative;padding:8px 0 8px 26px;font-size:15px;line-height:1.45}
+.plan li:before{content:"";position:absolute;left:0;top:14px;width:12px;height:7px;border-left:2px solid var(--teal);border-bottom:2px solid var(--teal);transform:rotate(-45deg)}
+.plan .btn{width:100%}
+.plan.hot .btn{background:var(--teal);border-color:var(--teal);color:#fff}
+.solo{margin-top:26px;border:1.5px dashed var(--mid);border-radius:22px;padding:26px 32px;display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap}
+.solo b{font-family:var(--serif);font-size:24px;color:var(--deep);display:block}
+.solo span{color:var(--mid)}
+.pnote{margin-top:18px;font-size:14px;color:var(--mid)}
+
+/* faq */
+.faq{background:var(--cream2)}
+.faq .wrap{display:grid;grid-template-columns:.8fr 1.2fr;gap:64px}
+@media(max-width:900px){.faq .wrap{grid-template-columns:1fr;gap:32px}}
+details{border-bottom:1px solid var(--line);padding:22px 0}
+details:first-of-type{border-top:1px solid var(--line)}
+summary{cursor:pointer;font-family:var(--serif);font-size:21px;font-weight:600;color:var(--deep);list-style:none;display:flex;justify-content:space-between;gap:20px}
+summary::-webkit-details-marker{display:none}
+summary:after{content:"+";color:var(--teal2);font-size:26px;line-height:1;font-family:var(--sans)}
+details[open] summary:after{content:"\2013"}
+details p{margin-top:12px;color:var(--mid);max-width:560px}
+
+/* about */
+.abt .wrap{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:center}
+@media(max-width:900px){.abt .wrap{grid-template-columns:1fr}}
+.abt p{color:var(--mid);margin-top:16px;font-size:18px}
+.quote{font-family:var(--serif);font-size:clamp(40px,5.4vw,70px);line-height:1;color:var(--deep);font-weight:600;letter-spacing:-.03em}
+.quote em{color:var(--teal2);font-weight:500}
+
+/* contact */
+.ct{background:var(--brown);color:var(--cream)}
+.ct .wrap{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:center}
+@media(max-width:900px){.ct .wrap{grid-template-columns:1fr}}
+.ct h2{color:var(--cream);font-size:clamp(44px,6vw,80px)}
+.ct p{margin:18px 0 0;color:#e3cd9b;font-size:18px;max-width:440px}
+.ct .eyebrow{color:var(--teal)}
+.cbox{background:var(--cream);color:var(--brown);border-radius:28px;padding:38px}
+.cbox a.line{display:block;padding:20px 0;border-bottom:1px solid var(--line);font-family:var(--serif);font-size:clamp(22px,2.6vw,30px);font-weight:600;color:var(--deep);transition:.2s}
+.cbox a.line:hover{color:var(--teal2);padding-left:8px}
+.cbox a.line small{display:block;font-family:var(--sans);font-size:12px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--mid);margin-bottom:4px}
+.cbox .btn{margin-top:26px;width:100%}
+
+footer{background:var(--deep);color:#d9c49a;padding:54px 0 36px;font-size:14px}
+footer .wrap{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:18px}
+footer .logo{color:var(--cream)}
+
+.rv{opacity:0;transform:translateY(22px);transition:opacity .7s,transform .7s}.rv.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}}
+@media(max-width:560px){section{padding:78px 0}.wrap{padding:0 20px}}
 </style>
 </head>
 <body>
 
-<nav><a class="logo" href="#top">LOOP<span style="color:var(--pk)">FRAME</span></a><div class="links"><a href="#craft">Clips</a><a href="#shoots">On location</a><a href="#how">How it works</a><a href="#packages">Packages</a><a href="#reviews">Reviews</a><a href="#about">About</a><a href="#join">Updates</a></div><a href="#packages">Get clips</a></nav>
+<header class="nav"><div class="wrap">
+  <a class="logo" href="#top" aria-label="Loopframe Media home"><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M12 8h20a13 13 0 0 1 0 26H12z" fill="#5C3522"/><path d="M22 30h24a13 13 0 0 1 0 26H22z" fill="#1F9C97"/></svg>Loopframe<small>MEDIA</small></a>
+  <ul>
+    <li><a href="#services">Services</a></li>
+    <li><a href="#packages">Packages</a></li>
+    <li><a href="#faq">FAQ</a></li>
+    <li><a href="#about">About</a></li>
+  </ul>
+  <a class="btn teal" href="#contact">Get a quote</a>
+</div></header>
 
-<div class="story" id="top">
- <div class="stage" id="stage">
-  <canvas id="water" aria-hidden="true"></canvas>
-  <div class="glow"></div><div class="floor"></div>
-  <div class="tx" id="t0"><h1>Bold<br>clips</h1><p>Long video in. Captioned 30-60 second hits out.</p><a class="btn k" href="#packages">Get clips</a></div>
-  <div class="tx" id="t1"><h2>Unwrap your<br>best moments</h2><p>We watch the whole thing so you don't have to.</p></div>
-  <div class="tx" id="t2"><h2>Never settle<br>for dead air</h2><p>Every clip opens on a hook and ends before it drags.</p></div>
-  <div class="tx" id="t3"><h2>Just bold hooks<br>in every clip</h2><p>Ready for TikTok, Shorts and Reels.</p><a class="btn" href="#craft">See the clips</a></div>
-
-  <div class="rig" id="rig" role="img" aria-label="A 3D laptop spins as you scroll, showing a video editor that cuts a long video into clips">
-   <div class="bg"><div class="bot"></div><div class="front"></div><div class="back"></div><div class="sl"></div><div class="sr"></div></div>
-   <div class="th"><div class="dg">
-     <div class="deck"><div class="grl"></div><div class="grr"></div><div class="keys" id="keys"></div><div class="pad"></div></div>
-     <div class="df dfr"></div><div class="df dfl"></div><div class="df dfs"></div></div>
-    <div class="lidg"><div class="lid" id="lid">
-     <div class="lf"><div class="cc">
-      <div class="bar"><b><i></i>Clipchamp</b><span>Untitled video</span><u>Export</u></div>
-      <div class="stg"><div class="pv" id="pv"><em>9:16</em></div><span id="tm">0:00 / 0:40</span></div>
-      <div class="pan"><h4>Clips</h4><div id="cl"></div></div>
-      <div class="tlw"><div class="rul"><span>0:00</span><span>0:10</span><span>0:20</span><span>0:30</span><span>0:40</span></div>
-       <div class="trk"><div class="vt" id="vt"></div><i class="ph" id="ph"></i></div><div class="st" id="st">Finding the best moments…</div></div>
-     </div></div>
-     <div class="lb"></div>
-    </div></div></div>
+<main id="top">
+<section class="hero"><div class="wrap">
+  <div>
+    <div class="eyebrow">Videography &amp; Meta Ads · Central Coast, NSW</div>
+    <h1>Video that gets your business <em>seen.</em></h1>
+    <p class="lead">We film at your business, edit it professionally, then run it as Facebook and Instagram ads so more of the right people find you.</p>
+    <div class="row"><a class="btn teal" href="#contact">Get a quote</a><a class="btn ghost" href="#packages">View packages</a></div>
+    <div class="meta">
+      <div><b>On site</b><span>We come to you</span></div>
+      <div><b>Pro gear</b><span>Camera, audio, lighting</span></div>
+      <div><b>From $499</b><span>AUD per month</span></div>
+    </div>
   </div>
- </div>
-</div>
-
-
-<section class="craft" id="craft"><div class="wrap">
- <div><h2 class="big">Craft &amp; speed</h2>
-  <p>Real editors pick the moments, cut each clip to 5 seconds and add captions that match your brand. You send one long video. We send back a batch that is ready to post.</p>
-  <a class="btn k" href="#how">How it works</a></div>
- <!-- Full-length clips: clip1.mp4 to clip4.mp4. Laptop 10s cuts: "clip1 (1).mp4" etc. Click a clip for sound. -->
- <div class="coll" aria-label="Example clips">
-  <div class="cd"><video src="clip1.mp4" poster="clip1.jpg" muted loop playsinline preload="metadata" aria-label="Podcast clip"></video><b>0:58</b><i class="pb"></i><button class="snd" type="button" aria-label="Toggle sound"><svg viewBox="0 0 24 24"><path d="M4 9v6h4l5 4V5L8 9H4z"/><path class="off" d="M17 9l5 6M22 9l-5 6"/><path class="on" d="M16.5 8.5a5 5 0 0 1 0 7M19 6a8.5 8.5 0 0 1 0 12"/></svg></button></div>
-  <div class="cd"><video src="clip2.mp4" poster="clip2.jpg" muted loop playsinline preload="metadata" aria-label="Interview clip"></video><b>1:00</b><i class="pb"></i><button class="snd" type="button" aria-label="Toggle sound"><svg viewBox="0 0 24 24"><path d="M4 9v6h4l5 4V5L8 9H4z"/><path class="off" d="M17 9l5 6M22 9l-5 6"/><path class="on" d="M16.5 8.5a5 5 0 0 1 0 7M19 6a8.5 8.5 0 0 1 0 12"/></svg></button></div>
-  <div class="cd"><video src="clip3.mp4" poster="clip3.jpg" muted loop playsinline preload="metadata" aria-label="Stream montage clip"></video><b>0:59</b><i class="pb"></i><button class="snd" type="button" aria-label="Toggle sound"><svg viewBox="0 0 24 24"><path d="M4 9v6h4l5 4V5L8 9H4z"/><path class="off" d="M17 9l5 6M22 9l-5 6"/><path class="on" d="M16.5 8.5a5 5 0 0 1 0 7M19 6a8.5 8.5 0 0 1 0 12"/></svg></button></div>
-  <div class="cd"><video src="clip4.mp4" poster="clip4.jpg" muted loop playsinline preload="metadata" aria-label="Skit clip"></video><b>0:11</b><i class="pb"></i><button class="snd" type="button" aria-label="Toggle sound"><svg viewBox="0 0 24 24"><path d="M4 9v6h4l5 4V5L8 9H4z"/><path class="off" d="M17 9l5 6M22 9l-5 6"/><path class="on" d="M16.5 8.5a5 5 0 0 1 0 7M19 6a8.5 8.5 0 0 1 0 12"/></svg></button></div>
- </div>
+  <div class="vids">
+    <div class="hp">
+      <div class="hp1"><span>01</span><b>Film</b><p>On site, with pro camera, audio and lighting.</p></div>
+      <div class="hp1"><span>02</span><b>Edit</b><p>Professional editing and colour grading.</p></div>
+      <div class="hp1 t"><span>03</span><b>Promote</b><p>Meta Ads on Facebook and Instagram.</p></div>
+    </div>
+  </div>
 </div></section>
 
-<section class="how" id="how"><div class="wrap">
- <h2 class="big">How it works</h2>
- <div class="st3">
-  <div class="stp"><b>Send the long videos, podcasts, streams and more</b><span>Share a link or upload the file and me and my team will handle everything from there.</span></div>
-  <div class="stp"><b>We cut, caption, B-Roll and add audio suited for you and fix your current problems with your clips to target your goals</b><span>our editors finds the perfect moments and finishes every clip.</span></div>
-  <div class="stp"><b>Clips times depend how many clips you order</b><span>Download them, ready for posting straight away.</span></div>
- </div>
+<div class="strip" aria-hidden="true"><div>
+  <span>Business promotional videos</span><span>Instagram Reels</span><span>TikTok videos</span><span>Facebook video</span><span>Ad creatives</span><span>Behind the scenes</span><span>Interviews</span>
+  <span>Business promotional videos</span><span>Instagram Reels</span><span>TikTok videos</span><span>Facebook video</span><span>Ad creatives</span><span>Behind the scenes</span><span>Interviews</span>
+</div></div>
+
+<section id="services"><div class="wrap">
+  <div class="sh rv"><div class="eyebrow">What we do</div><h2>Everything from filming to advertising</h2><p>One team handles the shoot, the edit and the ads, so your content works harder.</p></div>
+  <div class="svc">
+    <div class="sv rv"><i>01</i><h3>Videography</h3><p>Professional on-site filming with a Sony ZV-E10, DJI wireless mics and lighting.</p></div>
+    <div class="sv rv"><i>02</i><h3>Editing</h3><p>Professional editing and colour grading, exported ready for social media.</p></div>
+    <div class="sv rv"><i>03</i><h3>Social content</h3><p>Reels, TikToks and Facebook videos, plus behind-the-scenes and interviews.</p></div>
+    <div class="sv rv"><i>04</i><h3>Meta Ads</h3><p>Facebook and Instagram campaigns set up, managed and reported on monthly.</p></div>
+  </div>
 </div></section>
 
-<section class="loc" id="shoots"><div class="wrap">
- <div>
-  <span class="kick">On location</span>
-  <h2 class="big">We come<br>to you</h2>
-  <p class="lead">Local business? We turn up with professional equipment, film the content on site and edit it into clips that are ready to post.</p>
-  <ul class="eq" aria-label="Equipment"><li>Pro camera</li><li>Lighting kit</li><li>Pro audio</li><li>Stabilised shots</li></ul>
-  <ol class="ls"><li><i>1</i>Tell us about your business and what you want to show off.</li><li><i>2</i>We film at your location with the full setup.</li><li><i>3</i>We edit, caption and hand over clips for every platform.</li></ol>
-  <a class="btn k" href="mailto:loopframeagency@gmail.com?subject=On-location%20shoot">Book a shoot</a>
- </div>
- <!-- Example clips: save your two videos as shoot1.mp4 and shoot2.mp4 (optional posters shoot1.jpg / shoot2.jpg) in the same folder as this page. -->
- <div class="locv" aria-label="On-location example clips"><div class="cd"><video src="shoot1.mp4" poster="shoot1.jpg" muted loop playsinline preload="metadata" aria-label="On-location example clip 1"></video><div class="nov"><span>Example clip 1</span><small>Add shoot1.mp4 next to this page</small></div><b>0:30</b><i class="pb"></i><button class="snd" type="button" aria-label="Toggle sound"><svg viewBox="0 0 24 24"><path d="M4 9v6h4l5 4V5L8 9H4z"/><path class="off" d="M17 9l5 6M22 9l-5 6"/><path class="on" d="M16.5 8.5a5 5 0 0 1 0 7M19 6a8.5 8.5 0 0 1 0 12"/></svg></button><em class="lt">On location</em></div><div class="cd"><video src="shoot2.mp4" poster="shoot2.jpg" muted loop playsinline preload="metadata" aria-label="On-location example clip 2"></video><div class="nov"><span>Example clip 2</span><small>Add shoot2.mp4 next to this page</small></div><b>0:30</b><i class="pb"></i><button class="snd" type="button" aria-label="Toggle sound"><svg viewBox="0 0 24 24"><path d="M4 9v6h4l5 4V5L8 9H4z"/><path class="off" d="M17 9l5 6M22 9l-5 6"/><path class="on" d="M16.5 8.5a5 5 0 0 1 0 7M19 6a8.5 8.5 0 0 1 0 12"/></svg></button><em class="lt">On location</em></div></div>
+<section id="how"><div class="wrap">
+  <div class="sh rv"><div class="eyebrow">Process</div><h2>How it works</h2></div>
+  <div class="steps">
+    <div class="stp rv"><b>1</b><h3>Tell us about your business</h3><p>Share your goals, your industry and what you want to promote.</p></div>
+    <div class="stp rv"><b>2</b><h3>We film and edit</h3><p>We come to you, film with professional gear, then edit and colour grade your videos.</p></div>
+    <div class="stp rv"><b>3</b><h3>We promote and report</h3><p>On Growth and Premium we set up and run your Meta Ads and send a monthly report.</p></div>
+  </div>
 </div></section>
 
-<section class="pk" id="packages"><div class="wrap">
- <h2 class="big">Pick your batch</h2>
- <!-- Prices are placeholders: replace with your real packages -->
- <div class="plans">
-  <div class="plan"><h3>Starter</h3><div class="pr">$150<small>/month</small></div><ul><li>20 clips a month</li><li>Captions, B-roll, audio included</li><li>every clip is suited to your need of service</li></ul><a class="btn" href="mailto:loopframeagency@gmail.com?subject=Starter">Choose Starter</a></div>
-  <div class="plan hot"><h3>Growth</h3><div class="pr">$250<small>/month</small></div><ul><li>40 clips a month</li><li>Captions, B-roll, audio included</li><li>Again every clip is suited to your needs and target current problems</li></ul><a class="btn" href="mailto:loopframeagency@gmail.com?subject=Growth">Choose Growth</a></div>
-  <div class="plan"><h3>Studio</h3><div class="pr">Custom</div><ul><li>Daily clips</li><li>Dedicated editor</li><li>suited for every social media platform</li></ul><a class="btn" href="mailto:loopframeagency@gmail.com?subject=Studio">Talk to us</a></div>
- </div>
+<section class="vg" id="shoots"><div class="wrap">
+  <div class="rv">
+    <div class="eyebrow">Videography</div>
+    <h2>We come to you</h2>
+    <p class="lead">Professional video production for businesses, filmed on site on the Central Coast and edited into content that is ready to post.</p>
+    <ul class="chk"><li>Business promotional videos</li><li>Instagram Reels</li><li>TikTok videos</li><li>Facebook video content</li><li>Social media advertising creatives</li><li>Behind-the-scenes content</li><li>Business introductions</li><li>Interviews and testimonials</li></ul>
+    <div class="gear"><span>Sony ZV-E10 camera</span><span>DJI wireless mics</span><span>Pro audio</span><span>Lighting</span><span>Pro editing software</span></div>
+    <a class="btn" href="mailto:loopframeagency@gmail.com?subject=Book%20a%20shoot">Book a shoot</a>
+  </div>
+  <div class="kit rv"><h3>On-site kit</h3><ul><li><b>Camera</b>Sony ZV-E10</li><li><b>Audio</b>DJI wireless mics and pro audio</li><li><b>Lighting</b>Professional lighting</li><li><b>Editing</b>Professional editing software</li></ul></div>
 </div></section>
 
-<section class="rev" id="reviews"><div class="wrap">
- <h2 class="big">What clients say</h2>
- <p class="sub">Real words from creators and brands we've cut clips for.</p>
- <!-- Replace each [bracketed] item with a real review (with the client's OK). Delete this section if you have none yet. -->
- <div class="rg">
-  <div class="rc ph2"><div class="stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
-   <q>[Paste a real client review here]</q>
-   <div class="who"><div class="av">?</div><div><b>[Client name]</b><span>[Their channel or business]</span></div></div></div>
-  <div class="rc ph2"><div class="stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
-   <q>[Paste a real client review here]</q>
-   <div class="who"><div class="av">?</div><div><b>[Client name]</b><span>[Their channel or business]</span></div></div></div>
-  <div class="rc ph2"><div class="stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
-   <q>[Paste a real client review here]</q>
-   <div class="who"><div class="av">?</div><div><b>[Client name]</b><span>[Their channel or business]</span></div></div></div>
- </div>
+<section class="ads" id="ads"><div class="wrap">
+  <div class="rv">
+    <div class="eyebrow">Paid advertising</div>
+    <h2>Meta Ads that work for you</h2>
+    <p class="lead">We run Facebook and Instagram ads for your business, using video made for the job, so your content reaches potential customers instead of sitting on your page.</p>
+    <a class="btn teal" href="mailto:loopframeagency@gmail.com?subject=Meta%20Ads%20enquiry">Ask about ads</a>
+  </div>
+  <div class="incl rv">
+    <h3>What's included</h3>
+    <ul><li>Campaign setup</li><li>Audience targeting</li><li>Ad creative production</li><li>Advertising management</li><li>Performance monitoring</li><li>Campaign optimisation</li><li>Monthly reporting</li></ul>
+    <p>Advertising budget is always separate from our management fee and is paid directly by you. Google Ads may be offered as an extra service later.</p>
+  </div>
 </div></section>
 
-<section class="nl" id="join"><div class="wrap">
- <h2 class="big">Clip-packed updates straight into your inbox + 10% off your first month</h2>
- <div class="nlc"><p>Get clipping tips and open spots first.</p>
-  <form id="nf"><input type="email" required placeholder="Your email" aria-label="Your email"><button class="btn k" type="submit" id="nb">Join the list</button></form></div>
+<div class="who"><div class="wrap">
+  <div class="rv"><h2>Built for local business</h2><p>We work with businesses across different industries. Based on the Central Coast, NSW, with surrounding areas available by arrangement. Additional travel can be quoted separately.</p></div>
+  <div class="tags rv"><span>Restaurants and cafes</span><span>Gyms and fitness</span><span>Real estate agencies</span><span>Automotive</span><span>Retail stores</span><span>Beauty and hair salons</span><span>Local service businesses</span></div>
+</div></div>
+
+<section id="packages"><div class="wrap">
+  <div class="sh rv"><div class="eyebrow">Packages</div><h2>Clear monthly pricing</h2><p>Pick the level that suits your business. All prices are in AUD.</p></div>
+  <div class="plans">
+    <div class="plan rv"><h3>Starter</h3><div class="pr">$499<small> AUD/month</small></div><ul><li>4 professionally edited videos per month</li><li>1 filming session per month</li><li>Promotional and social media content</li><li>Professional editing and colour grading</li><li>Social media-ready exports</li></ul><a class="btn ghost" href="mailto:loopframeagency@gmail.com?subject=Starter">Choose Starter</a></div>
+    <div class="plan hot rv"><span class="pop">MOST POPULAR</span><h3>Growth</h3><div class="pr">$899<small> AUD/month</small></div><ul><li>8 professionally edited videos per month</li><li>1-2 filming sessions per month</li><li>Promotional videos and social media content</li><li>Professional editing and colour grading</li><li>Meta Ads campaign setup</li><li>Basic advertising management</li><li>Monthly performance reporting</li></ul><a class="btn" href="mailto:loopframeagency@gmail.com?subject=Growth">Choose Growth</a></div>
+    <div class="plan rv"><h3>Premium</h3><div class="pr">$1,499<small> AUD/month</small></div><ul><li>12 professionally edited videos per month</li><li>Up to 2 filming sessions per month</li><li>Promotional and advertising videos</li><li>Creative direction and content planning</li><li>Meta Ads campaign setup and management</li><li>Ad creative production</li><li>Campaign monitoring and optimisation</li><li>Monthly performance reporting</li></ul><a class="btn ghost" href="mailto:loopframeagency@gmail.com?subject=Premium">Choose Premium</a></div>
+  </div>
+  <div class="solo rv"><div><b>Meta Ads management only</b><span>From $350 AUD per month, plus a $150 AUD setup fee.</span></div><a class="btn" href="mailto:loopframeagency@gmail.com?subject=Meta%20Ads%20management">Ask about ads</a></div>
+  <p class="pnote">Advertising spend is not included in any package and is paid separately by you.</p>
 </div></section>
 
-<section class="faq"><div class="wrap">
- <details><summary>How long is each clip?</summary><p>Every clip is 30-60 seconds. every clip is unique and ask if you need a problem solved with you current clips, custom packages are available if you need more or less clips.</p></details>
- <details><summary>What do you need from me?</summary><p>The long video as a link or file. Add fonts and colours so we can make the clips unique to you but don't worry if you dont have these we will provide fonts and colors deticated to you.</p></details>
- <details><summary>Do you film in person?</summary><p>Yes. For local businesses we come to your location with professional equipment, film the content on site and edit it into clips. Get in touch to talk about your area and what you need.</p></details>
- <details><summary>Can you make clips for different platforms?</summary><p>Yes. you send through the social media platforms you want to post on, we make it with correct size ratio and caption placement.</p></details>
+<section class="faq" id="faq"><div class="wrap">
+  <div class="rv"><div class="eyebrow">FAQ</div><h2>Common questions</h2></div>
+  <div class="rv">
+    <details><summary>Where are you based?</summary><p>On the Central Coast, NSW. Surrounding areas are available by arrangement, and any additional travel is quoted separately.</p></details>
+    <details><summary>Is ad spend included?</summary><p>No. Advertising budget is always separate from our management fee and is paid by you directly to the ad platform.</p></details>
+    <details><summary>Can I get ads without videography?</summary><p>Yes. Standalone Meta Ads management starts from $350 AUD per month with a $150 AUD setup fee.</p></details>
+    <details><summary>What equipment do you use?</summary><p>A Sony ZV-E10 camera, a DJI wireless microphone system, professional audio and lighting equipment, and professional video editing software.</p></details>
+    <details><summary>Which platforms do you run ads on?</summary><p>Meta Ads, which means Facebook and Instagram. Google Ads may be offered as an additional service once available.</p></details>
+    <details><summary>What kinds of videos can you make?</summary><p>Business promotional videos, Instagram Reels, TikTok videos, Facebook video content, social media ad creatives, behind-the-scenes content, business introductions, and interviews and testimonials.</p></details>
+  </div>
 </div></section>
 
 <section class="abt" id="about"><div class="wrap">
- <h2 class="big">About<br><span>us</span></h2>
- <div>
-  <p>LoopFrame is a short form content agency helping creators, influencers, streamers and businesses grow their online presence. We transform long form content, livestreams and podcasts into engaging short form content for social media platforms like TikTok, Instagram Reels and YouTube Shorts.</p>
-  <p>Our mission is to make your life easier by turning your content into short, engaging clips, helping creators reach new audiences and grow their platforms through consistent, high quality content.</p>
- </div>
- <div class="tag">Your content. <em>More reach.</em></div>
+  <div class="rv"><div class="eyebrow">About us</div><div class="quote">Your business. <em>Seen.</em></div></div>
+  <div class="rv">
+    <p>Loopframe Media is a videography and digital marketing agency helping businesses improve their online presence through professional video production, social media content and paid advertising.</p>
+    <p>Our goal is to help businesses create engaging content, reach more potential customers and grow their brand.</p>
+  </div>
 </div></section>
 
-<footer><div class="mega">LoopFrame</div><div class="row"><span>Clipping agency</span><a href="mailto:loopframeagency@gmail.com">loopframeagency@gmail.com</a></div></footer>
+<section class="ct" id="contact"><div class="wrap">
+  <div class="rv"><div class="eyebrow">Contact</div><h2>Let's talk about your business</h2><p>Tell us what you need and we will recommend the right package.</p></div>
+  <div class="cbox rv">
+    <a class="line" href="tel:0434129530"><small>Call</small>0434 129 530</a>
+    <a class="line" href="mailto:loopframeagency@gmail.com"><small>Email</small>loopframeagency@gmail.com</a>
+    <a class="btn teal" href="mailto:loopframeagency@gmail.com?subject=Quote%20request">Request a quote</a>
+  </div>
+</div></section>
+</main>
+
+<footer><div class="wrap">
+  <a class="logo" href="#top"><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M12 8h20a13 13 0 0 1 0 26H12z" fill="#FBF0CC"/><path d="M22 30h24a13 13 0 0 1 0 26H22z" fill="#1F9C97"/></svg>Loopframe<small>MEDIA</small></a>
+  <span>Videography and Meta Ads · Central Coast, NSW</span>
+  <span>&copy; <script>document.write(new Date().getFullYear())</script> Loopframe Media</span>
+</div></footer>
 
 <script>
 (function(){
-var $=function(i){return document.getElementById(i)};
-var story=document.querySelector(".story"),stage=$("stage"),rig=$("rig"),lid=$("lid"),keys=$("keys"),
- ph=$("ph"),pv=$("pv"),cap=$("cap"),tm=$("tm"),st=$("st"),vt=$("vt"),cl=$("cl"),tx=[$("t0"),$("t1"),$("t2"),$("t3")];
-function c(x,a,b){return Math.max(a,Math.min(b,x))}
-function ease(x){x=c(x,0,1);return x*x*(3-2*x)}
-/* keyboard */
-var R=[["esc:1.5","F1","F2","F3","F4","F5","F6","F7","F8","F9","F10","F11","F12","\u25CF:1.5"],
- "`1234567890-=".split("").concat(["delete:2"]),["tab:1.5"].concat("qwertyuiop[]".split(""),["\\:1.5"]),
- ["caps:1.75"].concat("asdfghjkl;'".split(""),["return:2.25"]),["shift:2.25"].concat("zxcvbnm,./".split(""),["shift:2.75"]),
- ["fn","ctrl","opt","cmd:1.25","space:5","cmd:1.25","opt","\u25C0:1.17","\u25B2\u25BC:1.17","\u25B6:1.17"]],H=[.62,1,1,1,1,1];
-R.forEach(function(row,r){var d=document.createElement("div");d.className="kr";d.style.flex=H[r];
- row.forEach(function(s){var p=s.split(":"),k=document.createElement("div");k.className="kk";k.style.setProperty("--w",p[1]||1);k.textContent=p[0];d.appendChild(k)});keys.appendChild(d)});
-/* clips */
-var N=4,CL=10,SCAN=3.2,CYC=SCAN+N*CL,pvEl=$("pv"),segs=[],chs=[],vids=[],curKey=null,i;
-function fmt(s){s=Math.floor(s);return Math.floor(s/60)+":"+(s%60<10?"0":"")+(s%60)}
-for(i=0;i<N;i++){var s=document.createElement("div");s.className="seg";s.style.setProperty("--h",10+i*70);s.textContent="10s";
- s.style.backgroundImage="linear-gradient(rgba(0,0,0,.2),rgba(0,0,0,.55)),url(clip"+(i+1)+".jpg)";vt.appendChild(s);segs.push(s);
- var d=document.createElement("div");d.className="c";d.innerHTML="<span>Clip "+(i+1)+"</span><span>0:10</span>";cl.appendChild(d);chs.push(d);
- /* the 10-second cut of each clip plays inside the laptop editor */
- var v=document.createElement("video");v.src="clip"+(i+1)+"%20("+(i+1)+").mp4";v.poster="clip"+(i+1)+".jpg";v.muted=true;v.defaultMuted=true;v.loop=true;v.playsInline=true;v.preload="auto";v.setAttribute("playsinline","");v.setAttribute("muted","");pvEl.appendChild(v);vids.push(v)}
-function show(key){
- if(key===curKey)return;curKey=key;
- var idx=key==="s"?0:key;
- vids.forEach(function(v,k){v.classList.toggle("on",k===idx);
-  if(key!==null&&key!=="s"&&k===idx&&!reduce){try{v.currentTime=0}catch(e){}var p=v.play();if(p&&p.catch)p.catch(function(){})}else v.pause()});
- segs.forEach(function(s,k){s.classList.toggle("act",key!=="s"&&k===key)});
- chs.forEach(function(c,k){c.classList.toggle("act",key!=="s"&&k===key)});
-}
-/* headline windows: [fade in start, full, full end, fade out end] */
-var W=[[-1,-1,.15,.22],[.18,.25,.4,.47],[.43,.5,.65,.72],[.68,.75,2,3]];
-var reduce=matchMedia("(prefers-reduced-motion: reduce)").matches,vis=true;
-if("IntersectionObserver" in window)new IntersectionObserver(function(e){vis=e[0].isIntersecting}).observe(story);
-function frame(now){
- if(vis||reduce){
-  var vw=innerWidth,vh=stage.clientHeight,t=now/1000;
-  var p=c(-story.getBoundingClientRect().top/(story.offsetHeight-vh),0,1);
-  /* headline text */
-  tx.forEach(function(el,k){var w=W[k],o=ease((p-w[0])/(w[1]-w[0]))*(1-ease((p-w[2])/(w[3]-w[2])));
-   if(k==0&&p<.15)o=1-ease((p-.15)/.07);if(k==0&&p>=.15)o=1-ease((p-.15)/.07);
-   el.style.opacity=o;el.style.transform="translateY("+((1-o)*30)+"px)";el.style.visibility=o>.01?"visible":"hidden"});
-  /* laptop: opens, flips, shows its lid, opens again and slides to the side */
-  var S=Math.min(vw*.7/760,vh*.62/640)*(1-.18*ease((p-.72)/.2));
-  var flip=ease((p-.4)/.18)*(1-ease((p-.62)/.14));            /* 1 = lid closed, viewed from above */
-  var op=1-flip;
-  var ry=-28+p*420+Math.sin(t*.8)*5;
-  var rx=-16-flip*40+Math.sin(t*.6)*3;
-  var tx2=ease((p-.72)/.22)*vw*.2*(vw>760?1:0);
-  var ty=Math.sin(t*1.3)*8;
-  rig.style.transform="translate3d("+tx2+"px,"+ty+"px,0) scale("+S+") rotateX("+rx+"deg) rotateY("+ry+"deg)";
-  lid.style.transform="rotateX("+(-90+105*op)+"deg)";
-  /* editor autoplays */
-  /* phase 1: AI scan cuts the long video into clips. phase 2: each 10s clip plays in turn */
-  var tt=reduce?SCAN+2:t%CYC;
-  if(op<.05){show(null)}
-  else if(tt<SCAN){
-   var e=tt/SCAN;show("s");
-   ph.style.left=(e*100)+"%";
-   for(var j=0;j<N;j++){var on=e>(j+1)/N-.001;segs[j].classList.toggle("cut",on);chs[j].classList.toggle("on",on)}
-   tm.textContent="0:00 / 0:40";st.textContent=e>.05?"Cutting 10-second clips…":"Finding the best moments…";
-  }else{
-   var q=tt-SCAN,idx=Math.min(N-1,Math.floor(q/CL));show(idx);
-   ph.style.left=Math.min(99.5,q/(N*CL)*100)+"%";
-   for(var j2=0;j2<N;j2++){segs[j2].classList.add("cut");chs[j2].classList.add("on")}
-   tm.textContent=fmt(q)+" / 0:40";st.textContent="Clip "+(idx+1)+" of "+N+" · 10 seconds each · ready to export";
-  }
- }else if(curKey!==null){show(null)}
- requestAnimationFrame(frame)}
-requestAnimationFrame(frame);
-/* full-length clip cards: autoplay muted when in view, click for sound */
-var cds=[].slice.call(document.querySelectorAll(".cd"));
-var cio="IntersectionObserver" in window?new IntersectionObserver(function(es){es.forEach(function(e){
- var v=e.target.querySelector("video");
- if(e.isIntersecting&&!reduce){var p=v.play();if(p&&p.catch)p.catch(function(){})}else v.pause()})},{threshold:.35}):null;
-cds.forEach(function(cd){
- var v=cd.querySelector("video"),pb=cd.querySelector(".pb"),lb=cd.querySelector("b");
- if(cd.querySelector(".nov")){var okf=function(){cd.classList.add("ok")};v.addEventListener("loadeddata",okf);if(v.readyState>=2)okf()}
- var setd=function(){if(v.duration&&isFinite(v.duration)){var s=Math.round(v.duration);lb.textContent=Math.floor(s/60)+":"+(s%60<10?"0":"")+(s%60)}};v.addEventListener("loadedmetadata",setd);if(v.readyState>=1)setd();
- v.addEventListener("timeupdate",function(){if(v.duration)pb.style.width=(v.currentTime/v.duration*100)+"%"});
- cd.addEventListener("click",function(){
-  var on=!cd.classList.contains("sound");
-  cds.forEach(function(o){o.classList.remove("sound");o.querySelector("video").muted=true});
-  if(on){cd.classList.add("sound");v.muted=false;var p=v.play();if(p&&p.catch)p.catch(function(){})}
- });
- if(cio)cio.observe(cd);
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.12});
+document.querySelectorAll('.rv').forEach(function(el){io.observe(el)});
+var cards=[].slice.call(document.querySelectorAll('.cd,.vc'));
+var vio=new IntersectionObserver(function(es){es.forEach(function(e){var v=e.target;if(e.isIntersecting){var p=v.play();if(p&&p.catch)p.catch(function(){})}else v.pause()})},{threshold:.35});
+cards.forEach(function(c){
+  var v=c.querySelector('video');
+  ['loadeddata','loadedmetadata','canplay','playing'].forEach(function(ev){v.addEventListener(ev,function(){if(v.videoWidth)c.classList.add('ok')})});
+  if(v.readyState>=2&&v.videoWidth)c.classList.add('ok');
+  vio.observe(v);
+  c.addEventListener('click',function(){
+    var on=v.muted;
+    cards.forEach(function(o){o.querySelector('video').muted=true;o.classList.remove('snd')});
+    if(on){v.muted=false;c.classList.add('snd');v.currentTime=0;v.play().catch(function(){})}
+  });
 });
-$("nf").addEventListener("submit",function(ev){ev.preventDefault();$("nb").textContent="You're on the list"});
-})();
-</script>
-<script>
-/* water: ripples spawn wherever the mouse moves over the hero background */
-(function(){
-var cv=document.getElementById("water"),stage=document.getElementById("stage");
-if(!cv||!stage)return;
-var reduce=matchMedia("(prefers-reduced-motion: reduce)").matches;
-var gl=null;try{gl=cv.getContext("webgl",{antialias:false,alpha:false})}catch(e){}
-if(!gl)return; /* falls back to the plain dark blue gradient */
-var N=24;
-var VS="attribute vec2 a;void main(){gl_Position=vec4(a,0.,1.);}";
-var FS="precision highp float;uniform vec2 R;uniform float T;uniform vec4 rip["+N+"];"+
-"vec3 pal(float k){k=mod(k,3.);vec3 a=vec3(.82,.53,.34),b=vec3(.67,.13,.06),c=vec3(.93,.94,.93);return mix(mix(mix(a,b,smoothstep(0.,1.,k)),c,smoothstep(1.,2.,k)),a,smoothstep(2.,3.,k));}"+
-"float H(vec2 p){float h=0.;"+
-" for(int i=0;i<"+N+";i++){vec4 r=rip[i];float age=T-r.z;if(age<0.||age>6.)continue;"+
-"  float d=length(p-r.xy);float x=d-.34*age;"+
-"  h+=r.w*sin(x*88.)*exp(-x*x*150.)*exp(-age*.62)*exp(-d*.7);}"+
-" h+=.018*sin(p.x*7.+T*.6)*sin(p.y*6.-T*.45)+.012*sin((p.x+p.y)*11.+T*.9);"+
-" return h;}"+
-"void main(){vec2 p=(gl_FragCoord.xy-.5*R)/R.y;float e=.0035;"+
-" float dx=(H(p+vec2(e,0.))-H(p-vec2(e,0.)))/(2.*e);float dy=(H(p+vec2(0.,e))-H(p-vec2(0.,e)))/(2.*e);"+
-" vec3 n=normalize(vec3(-dx*.016,-dy*.016,1.));"+
-" vec2 q=p+n.xy*.55;float g=length(q*vec2(.8,1.));"+
-" vec3 hc=pal(T*.07);vec3 deep=hc*.05,mid=hc*.36;"+
-" vec3 col=mix(mid,deep,smoothstep(.0,.9,g));"+
-" col+=hc*.25*(.5+.5*sin(q.x*5.+q.y*3.5+T*.25))*(1.-smoothstep(0.,.9,g))*.6;"+
-" vec3 L=normalize(vec3(-.45,.55,.7));float spec=pow(max(dot(reflect(-L,n),vec3(0.,0.,1.)),0.),70.);"+
-" float rim=1.-n.z;"+
-" col+=(hc*.8+.1)*rim*2.1;col+=hc*spec*1.6;col+=(hc*.4+.5)*pow(rim,2.)*3.;"+
-" col*=1.-.4*dot(p,p);gl_FragColor=vec4(col,1.);}";
-function sh(t,s){var o=gl.createShader(t);gl.shaderSource(o,s);gl.compileShader(o);
- if(!gl.getShaderParameter(o,gl.COMPILE_STATUS)){console.error(gl.getShaderInfoLog(o));return null}return o}
-var vs=sh(gl.VERTEX_SHADER,VS),fs=sh(gl.FRAGMENT_SHADER,FS);if(!vs||!fs)return;
-var pr=gl.createProgram();gl.attachShader(pr,vs);gl.attachShader(pr,fs);gl.linkProgram(pr);
-if(!gl.getProgramParameter(pr,gl.LINK_STATUS))return;gl.useProgram(pr);
-var bf=gl.createBuffer();gl.bindBuffer(gl.ARRAY_BUFFER,bf);gl.bufferData(gl.ARRAY_BUFFER,new Float32Array([-1,-1,3,-1,-1,3]),gl.STATIC_DRAW);
-var al=gl.getAttribLocation(pr,"a");gl.enableVertexAttribArray(al);gl.vertexAttribPointer(al,2,gl.FLOAT,false,0,0);
-var uR=gl.getUniformLocation(pr,"R"),uT=gl.getUniformLocation(pr,"T"),uRip=gl.getUniformLocation(pr,"rip");
-var data=new Float32Array(N*4),idx=0,t0=performance.now(),vis=true,W=1,H=1;
-for(var k=0;k<N;k++)data[k*4+2]=-100;
-function now(){return(performance.now()-t0)/1000}
-function size(){var s=innerWidth<800?.5:.6;W=Math.max(2,Math.round(stage.clientWidth*s));H=Math.max(2,Math.round(stage.clientHeight*s));cv.width=W;cv.height=H;gl.viewport(0,0,W,H)}
-size();addEventListener("resize",size);
-function drop(cx,cy,amp){
- var r=stage.getBoundingClientRect();if(!r.height)return;
- data[idx*4]=((cx-r.left)-r.width/2)/r.height;data[idx*4+1]=-((cy-r.top)-r.height/2)/r.height;
- data[idx*4+2]=now();data[idx*4+3]=amp;idx=(idx+1)%N;
-}
-var lx=-999,ly=-999,lt=0;
-addEventListener("pointermove",function(e){
- var r=stage.getBoundingClientRect();if(e.clientY<r.top||e.clientY>r.bottom||reduce)return;
- var dx=e.clientX-lx,dy=e.clientY-ly,d=Math.sqrt(dx*dx+dy*dy),tm=performance.now();
- if(d>10&&tm-lt>22){drop(e.clientX,e.clientY,Math.min(1,d/60)*.9+.45);lx=e.clientX;ly=e.clientY;lt=tm}
-},{passive:true});
-/* a gentle drop now and then, so the water is alive even with no mouse (and on phones) */
-function idle(){if(vis&&!reduce){var r=stage.getBoundingClientRect();drop(r.left+Math.random()*r.width,r.top+Math.random()*r.height,.55)}}
-setInterval(idle,2600);setTimeout(idle,600);
-if("IntersectionObserver" in window)new IntersectionObserver(function(e){vis=e[0].isIntersecting}).observe(stage);
-function draw(){gl.uniform2f(uR,W,H);gl.uniform1f(uT,now());gl.uniform4fv(uRip,data);gl.drawArrays(gl.TRIANGLES,0,3)}
-(function loop(){if(vis||reduce)draw();if(!reduce)requestAnimationFrame(loop)})();
 })();
 </script>
 </body>
