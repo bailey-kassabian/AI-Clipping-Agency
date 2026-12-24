@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
 <title>Loopframe Media | Paid Ads & Video on the Central Coast</title>
 <meta name="description" content="Central Coast marketing agency running Facebook, Instagram and Google ads, social media and video for local businesses. Packages from $249 a month.">
 <link rel="canonical" href="https://loopframe.org/">
@@ -245,6 +245,12 @@ footer .logo{color:var(--cream)}
 .rv{opacity:0;transform:translateY(22px);transition:opacity .7s,transform .7s}.rv.in{opacity:1;transform:none}
 @media(prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}}
 @media(max-width:560px){section{padding:78px 0}.wrap{padding:0 20px}}
+
+/* stop sideways sliding on phones */
+html,body{overflow-x:clip;max-width:100%;touch-action:pan-x pan-y}
+.ct .wrap>*{min-width:0}
+.cbox a.line{overflow-wrap:anywhere}
+@media(max-width:520px){.cbox{padding:28px 22px}.cbox a.line{font-size:19px}header .btn{white-space:nowrap;padding:11px 16px;font-size:14px}header .logo small{display:none}}
 </style>
 </head>
 <body>
@@ -439,5 +445,6 @@ cards.forEach(function(c){
 });
 })();
 </script>
+<script>['gesturestart','gesturechange','gestureend'].forEach(function(t){document.addEventListener(t,function(e){e.preventDefault()},{passive:false})});</script>
 </body>
 </html>
