@@ -268,6 +268,28 @@ html,body{overflow-x:clip;max-width:100%;touch-action:pan-x pan-y}
 .ct .wrap>*{min-width:0}
 .cbox a.line{overflow-wrap:anywhere}
 @media(max-width:520px){.cbox{padding:28px 22px}.cbox a.line{font-size:19px}header .btn{white-space:nowrap;padding:11px 16px;font-size:14px}header .logo small{display:none}}
+/* video background */
+.hero.vh{padding:0;background:var(--deep);color:var(--cream);isolation:isolate}
+.hero.vh .bgv{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2;background:var(--deep)}
+.hero.vh:after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,rgba(30,15,8,.90) 0%,rgba(30,15,8,.74) 42%,rgba(30,15,8,.30) 100%),linear-gradient(0deg,rgba(30,15,8,.55),rgba(30,15,8,0) 45%)}
+.hero.vh .wrap{display:flex;align-items:center;min-height:min(calc(100vh - 72px),860px);min-height:min(calc(100svh - 72px),860px);padding-top:72px;padding-bottom:72px}
+.hero.vh .wrap>div{max-width:760px}
+.hero.vh h1{color:var(--cream);font-size:clamp(44px,6.2vw,84px)}.hero.vh h1 em{color:#5fd0ca}
+.hero.vh .eyebrow{color:#7fdcd6}.hero.vh p.lead{color:#f0e2bb}
+.hero.vh .btn.ghost{color:var(--cream);border-color:rgba(251,240,204,.65)}.hero.vh .btn.ghost:hover{background:var(--cream);color:var(--deep)}
+.hero.vh .meta{border-top-color:rgba(251,240,204,.28);margin-top:44px}.hero.vh .meta b{color:var(--cream)}.hero.vh .meta span{color:#e2d0a2}
+@media(min-width:901px){.hero.vh .meta{grid-template-columns:repeat(4,max-content);gap:20px 38px}}
+.bgp{position:absolute;right:20px;bottom:20px;width:44px;height:44px;border-radius:50%;border:1px solid rgba(251,240,204,.5);background:rgba(30,15,8,.55);color:var(--cream);display:grid;place-items:center;cursor:pointer}
+.bgp svg{width:16px;height:16px;fill:currentColor}.bgp .pl{display:none}.bgp.off .pl{display:block}.bgp.off .pa{display:none}
+.bgp:focus-visible,.cd:focus-visible{outline:3px solid #7fdcd6;outline-offset:3px}
+.steps3{padding:56px 0 0}.steps3 .hp{grid-template-columns:repeat(3,1fr)}
+@media(max-width:900px){.steps3 .hp{grid-template-columns:1fr}}
+@media(max-width:700px){.hero.vh:after{background:linear-gradient(180deg,rgba(30,15,8,.52),rgba(30,15,8,.80))}.hero.vh .wrap{padding-top:56px;padding-bottom:84px}.hero.vh .meta{gap:18px 28px;grid-template-columns:1fr 1fr}}
+.watch .wrap{display:grid;grid-template-columns:1fr 1.15fr;gap:64px;align-items:center}
+.watch .reel{grid-template-columns:repeat(2,1fr)}.watch h2{margin-bottom:18px}.watch p{color:#d9c49a;font-size:18px;margin-bottom:28px;max-width:440px}
+.watch .btn{border-color:var(--teal)}.watch .cd{padding:0;text-align:left;font:inherit;color:inherit;width:100%}
+@media(max-width:900px){.watch .wrap{grid-template-columns:1fr;gap:40px}}
+@media(max-width:560px){.watch .reel{gap:12px}.watch .cd .m{left:12px;right:12px}.watch .cd .m h3{font-size:16px}}
 </style>
 </head>
 <body>
@@ -287,12 +309,14 @@ html,body{overflow-x:clip;max-width:100%;touch-action:pan-x pan-y}
 </div></header>
 
 <main id="top">
-<section class="hero"><div class="wrap">
+<section class="hero vh">
+<video class="bgv" id="bgv" muted loop playsinline preload="none" aria-hidden="true" tabindex="-1"></video>
+<div class="wrap">
   <div>
     <div class="eyebrow">Paid ads, marketing and video · Central Coast, NSW</div>
     <h1>Ads that put your business in front of <em>customers.</em></h1>
     <p class="lead">We set up, run and optimise Facebook and Instagram ads for local businesses, with the video and creative to make them work.</p>
-    <div class="row"><a class="btn teal" href="#contact">Get a quote</a><a class="btn ghost" href="#packages">View packages</a></div>
+    <div class="row"><a class="btn teal" href="#contact">Get a quote</a><a class="btn ghost" href="#watch">Watch our videos</a></div>
     <div class="meta">
       <div><b>Meta ads</b><span>Facebook + Instagram</span></div>
       <div><b>Monthly</b><span>Performance reports</span></div>
@@ -300,17 +324,26 @@ html,body{overflow-x:clip;max-width:100%;touch-action:pan-x pan-y}
       <div><b>ABN registered</b><span>ABN 17 895 867 958</span></div>
     </div>
   </div>
-  <div class="vids">
+</div>
+<button class="bgp" id="bgp" type="button" aria-label="Pause background video"><svg class="pa" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 2h4v12H3zM9 2h4v12H9z"/></svg><svg class="pl" viewBox="0 0 16 16" aria-hidden="true"><path d="M4 2l10 6-10 6z"/></svg></button>
+</section>
+
+<div class="strip" aria-hidden="true"><div><span>Campaign setup</span><span>Audience targeting</span><span>Ad creative</span><span>Facebook ads</span><span>Instagram ads</span><span>Google Ads reporting</span><span>Social media</span><span>Optimisation</span><span>Monthly reporting</span><span>Campaign setup</span><span>Audience targeting</span><span>Ad creative</span><span>Facebook ads</span><span>Instagram ads</span><span>Google Ads reporting</span><span>Social media</span><span>Optimisation</span><span>Monthly reporting</span></div></div>
+
+<section class="work watch" id="watch"><div class="wrap">
+  <div class="rv"><div class="eyebrow">Watch</div><h2>See how we film</h2><p>Meet Bailey, and see the gear we bring to every shoot. Filmed and edited by Loopframe Media.</p><a class="btn teal" href="#plans-video">See video prices</a></div>
+  <div class="reel rv">
+    <button class="cd" type="button" aria-label="Meet Bailey. Tap for sound"><video src="video-loopframe.mp4" poster="video-loopframe.jpg" muted loop playsinline preload="none"></video><span class="sd" aria-hidden="true"><svg class="off" viewBox="0 0 24 24"><path d="M4 9v6h4l5 4V5L8 9zM17 9l5 6M22 9l-5 6"/></svg><svg class="on" viewBox="0 0 24 24"><path d="M4 9v6h4l5 4V5L8 9zM17 8a5 5 0 010 8M19.5 5.5a9 9 0 010 13"/></svg></span><span class="m" style="display:block"><b>About us</b><h3>Meet Bailey</h3></span></button>
+    <button class="cd" type="button" aria-label="The gear we bring. Tap for sound"><video src="video-gear.mp4" poster="video-gear.jpg" muted loop playsinline preload="none"></video><span class="sd" aria-hidden="true"><svg class="off" viewBox="0 0 24 24"><path d="M4 9v6h4l5 4V5L8 9zM17 9l5 6M22 9l-5 6"/></svg><svg class="on" viewBox="0 0 24 24"><path d="M4 9v6h4l5 4V5L8 9zM17 8a5 5 0 010 8M19.5 5.5a9 9 0 010 13"/></svg></span><span class="m" style="display:block"><b>Behind the scenes</b><h3>The gear we bring</h3></span></button>
+  </div>
+</div></section>
+<div class="steps3"><div class="wrap">
     <div class="hp">
       <div class="hp1"><span>01</span><b>Set up</b><p>Campaign structure, audience targeting and ad creative.</p></div>
       <div class="hp1"><span>02</span><b>Run</b><p>We manage and optimise your ads on Facebook and Instagram.</p></div>
       <div class="hp1 t"><span>03</span><b>Report</b><p>A clear monthly performance report.</p></div>
     </div>
-  </div>
-</div></section>
-
-<div class="strip" aria-hidden="true"><div><span>Campaign setup</span><span>Audience targeting</span><span>Ad creative</span><span>Facebook ads</span><span>Instagram ads</span><span>Google Ads reporting</span><span>Social media</span><span>Optimisation</span><span>Monthly reporting</span><span>Campaign setup</span><span>Audience targeting</span><span>Ad creative</span><span>Facebook ads</span><span>Instagram ads</span><span>Google Ads reporting</span><span>Social media</span><span>Optimisation</span><span>Monthly reporting</span></div></div>
-
+</div></div>
 <section id="services"><div class="wrap">
   <div class="sh rv"><div class="eyebrow">What we do</div><h2>Paid advertising, handled for you</h2><p>We run the ads and make the creative, so you can run your business.</p></div>
   <div class="svc">
@@ -466,12 +499,25 @@ html,body{overflow-x:clip;max-width:100%;touch-action:pan-x pan-y}
 
 <script>
 (function(){
+var v=document.getElementById('bgv'),b=document.getElementById('bgp'),n=matchMedia('(max-width:700px)').matches?'hero-tall':'hero-wide';
+v.poster=n+'.jpg';v.muted=true;
+var still=matchMedia('(prefers-reduced-motion:reduce)').matches||(navigator.connection&&navigator.connection.saveData),user=still;
+function show(){b.classList.toggle('off',v.paused);b.setAttribute('aria-label',v.paused?'Play background video':'Pause background video')}
+function go(){if(!v.src)v.src=n+'.mp4';var p=v.play();if(p&&p.catch)p.catch(show)}
+v.addEventListener('play',show);v.addEventListener('pause',show);show();
+if(!still)go();
+b.addEventListener('click',function(){if(v.paused){user=false;go()}else{user=true;v.pause()}});
+new IntersectionObserver(function(e){if(e[0].isIntersecting){if(!user)go()}else v.pause()},{threshold:.05}).observe(v);
+})();
+</script>
+<script>
+(function(){
 var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.12});
 document.querySelectorAll('.rv').forEach(function(el){io.observe(el)});
 var cards=[].slice.call(document.querySelectorAll('.cd,.vc'));
 var vio=new IntersectionObserver(function(es){es.forEach(function(e){var v=e.target;if(e.isIntersecting){var p=v.play();if(p&&p.catch)p.catch(function(){})}else v.pause()})},{threshold:.35});
 cards.forEach(function(c){
-  var v=c.querySelector('video');
+  var v=c.querySelector('video');if(!v)return;
   ['loadeddata','loadedmetadata','canplay','playing'].forEach(function(ev){v.addEventListener(ev,function(){if(v.videoWidth)c.classList.add('ok')})});
   if(v.readyState>=2&&v.videoWidth)c.classList.add('ok');
   vio.observe(v);
